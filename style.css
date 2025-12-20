@@ -1,0 +1,290 @@
+@font-face{
+	font-family: "customFont1"; 
+	src: url("../fonts/AnimeAceBold.ttf") format("truetype");
+}
+
+@font-face{
+	font-family: "customFont2"; 
+	src: url("../fonts/Cute.ttf") format("truetype");
+}
+
+
+body {
+    background-image: url('../Image/Back.jpg');
+    background-size: cover;       /* Keep the image covering the entire area */
+    background-position: top;     
+    background-repeat: no-repeat;
+    background-attachment: scroll; /* Make the background scroll with the content */
+}
+
+/* Overlay Logo and Homepage Image */
+.overlay-img {
+    position: absolute;
+    bottom: 0;       
+    left: 50%;       
+    transform: translateX(-50%); 
+    width: 900px;
+    height: 500px;
+}
+
+/* Navigation */
+nav {
+    position: absolute;   /* Fixed at the top of the page */
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1400px;          /* Same width as image */
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+    z-index: 100;           
+}
+
+nav a {
+    color: white;           
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+    font-family: "customFont1";
+}
+
+nav a:hover {
+    background-color: LightBlue; /* Hovering becomes LightBlue */
+    color: black;               
+}
+
+/* Section */
+section {
+    width: 1400px;
+    margin: 50px auto;
+    padding: 50px;
+    background-color: #E6F7FF;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+
+section h1 {
+    text-align: center;          
+    position: relative;          
+    margin-top: 10px;           
+    margin-bottom: 20px;         
+    font-family: "customFont1";
+}
+
+/* Add separator line */
+section h1::after {
+    content: "";                 
+    display: block;
+    width: 400px;                
+    height: 4px;                 
+    background-color: LightBlue; 
+    margin: 10px auto 0;         
+    border-radius: 2px;          
+}
+
+section p {
+	  font-size: 23px;
+	  font-family: "customFont2";
+
+}
+
+
+
+.character-content {
+    display: flex;          
+    align-items: center;   
+    gap: 20px;              
+}
+
+.character-content img {
+    flex-shrink: 0;         
+}
+
+.character-content p {
+    margin: 0;              
+}
+
+
+/* Back to the top */
+#backToTop {
+    position: fixed;          
+    bottom: 30px;
+    right: 30px;
+    width: 120px;             
+    height: 120px;           
+    background-color: LightSkyBlue; 
+    color: white;           
+    border: none;
+    border-radius: 50%;      
+    font-size: 60px;          
+    cursor: pointer;
+    display: none;           
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: background-color 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #0099cc; 
+}
+
+.music-gallery {
+    display: flex;
+    flex-wrap: wrap;      
+    gap: 35px;             
+    padding: 10px;
+}
+
+.music-player {
+    position: relative;
+    width: 200px;          
+}
+
+.album-cover {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Play Button */
+.play-btn {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.play-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Music Information */
+.music-info {
+    margin-top: 10px;
+}
+
+.music-info h2 {
+    margin: 0;
+    font-size: 21px;
+}
+
+.music-info p {
+   margin: 5px 0 0;
+   font-size: 18px;
+   color: #333;
+}
+
+/* Video Play */
+.video-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 10px;
+}
+
+.video-player {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;  
+    width: 440px;             
+}
+
+.video-player iframe {
+    border-radius: 10px;
+}
+
+.video-player h3 {
+    margin: 5px 0 0;
+    font-size: 16px;
+    text-align: center; 
+}
+
+/* Fan Works Section */
+.fan-images {
+    display: flex;
+    gap: 60px;           
+    flex-wrap: wrap;      
+}
+
+.fan-images img {
+    width: 600px;        
+    height: 600px;        
+    object-fit: cover;    
+    border-radius: 10px;  
+
+}
+
+/* Comment Section */
+.comment-form input, .comment-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.comment-form button {
+    padding: 15px 30px;     
+    font-size: 20px;  
+    cursor: pointer;
+    background-color: LightSkyBlue; 
+    color: white;    
+    border: none;   
+    border-radius: 20px; 
+}
+
+.comment {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.comment-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.comment-text {
+    font-size: 16px;
+    color: #444;
+    text-align: justify;
+}
+
+.comment-form {
+    margin-bottom: 20px;  
+}
+
+/* Delete Button */
+.delete-btn {
+    margin-top: 5px;
+    padding: 5px 10px;
+    font-size: 14px;
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
